@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Akshay Chodhary Web</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: linear-gradient(135deg, #000000, #1a1a1a);
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      padding: 50px 20px;
+    }
+
+    h1 {
+      font-size: 35px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #aaa;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #ff0033;
+      border: none;
+      color: white;
+      font-size: 16px;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ff3366;
+      transform: scale(1.1);
+    }
+
+    .card {
+      margin-top: 30px;
+      padding: 20px;
+      background: #111;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(255,0,0,0.3);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Hello Akshay Chodhary</h1>
+    <p>Sir Web ka Payment Daal Do </p>
+
+    <button class="btn" onclick="showMsg()">Click Me</button>
+
+    <div class="card" id="card">
+      Welcome to my website 🚀
+    </div>
+  </div>
+
+  <script>
+    function showMsg() {
+      document.getElementById("card").innerHTML = "🔥 Ye Lali chali tinger mere aage kuch nhi h sixpack h to k h Gusoo hi dekh lyo ";
+    }
+  </script>
+
+</body>
+</html>
